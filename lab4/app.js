@@ -14,7 +14,7 @@ const sendJson = (res, statusCode, data, keyword, msg) => {
   res.writeHead(statusCode, { "content-type": "application/json" });
   res.end(data === "undefined" ? "" : JSON.stringify({ [keyword]: msg, data }));
 };
-
+//to parse the json
 const parseJSONBody = (req) => {
   return new Promise((resolve, reject) => {
     let body = "";
