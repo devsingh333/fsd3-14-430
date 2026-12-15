@@ -6,22 +6,23 @@ import Pen from "./components/Pen";
 import { books } from "./data/books";
 import { pens } from "./data/pens";
 
+
+const MyButton = () =>{
+  let count = 1;
+  const handleSubmit = ()=>{
+    console.log("button clicked : ", count);
+    
+    count++;
+  };
+  return (
+    <button className="bg-black text-white text-xl rounded-md m-4 px-4 py-2" onClick={handleSubmit}>Clicked {count} times</button>
+  )
+}
+
 export default function App(){
   return (
     <>
-    <h1>Online Book Store</h1>
-    <div className="container">
-      <Book book={books[0]}/>
-      <h1>Hello React</h1>
-      <Book book={books[1]}/>
-      <Book book={books[0]}/>
-      <Book book={books[1]}/>
-
-      <Pen pen={pens[0]}/>
-      <Pen pen={pens[1]}/>
-      <Fruit/>
-      <Event/>
-    </div>   
+      <MyButton/>
     </>
   );
 }

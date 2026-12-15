@@ -1,0 +1,32 @@
+<<<<<<< HEAD
+/Lab-3/node_modules/
+/lab4/node_modules
+/lab5/node_modules
+/lab7/backend/node_modules
+/lab7/frontend/node_modules
+=======
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+>>>>>>> 65bea55 (react small proj)
